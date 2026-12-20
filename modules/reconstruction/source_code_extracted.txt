@@ -1,0 +1,343 @@
+Parsed text from Code topic modelling 20251222.docx. Page markers removed; line wrapping retained. This is a source record, not an executable corrected script.
+
+import nltk
+
+import pandas as pd
+
+import re
+
+from nltk.corpus import stopwords
+
+from nltk.tokenize import word_tokenize
+
+from nltk.stem import WordNetLemmatizer
+
+from sklearn.feature_extraction.text import CountVectorizer
+
+from sklearn.decomposition import LatentDirichletAllocation
+
+
+
+# Load data
+
+data = pd.read_excel(
+
+  r'E:\Positive\AAAAFED\2025 Results\Revision Dec 2025\Speech files\Full consolidated
+speeches 20251221.xlsx'
+
+)
+
+
+
+# Custom stop words
+
+custom_stopwords = [
+
+    "may", "like", "one", "would", "also", "many", "new", "pdf", "http",
+
+    "see", "available", "gov", "want", "use", "speech",
+
+    "eu", "european", "fed", "ecb", "boe", "europe", "sepa", "euro", "mpc",
+
+    "need", "2014", "2015", "2016", "2017", "2018", "2019" "2020", "2021",
+
+    "2006", "2007", "2008", "2009", "2010", "2011" "2012", "2013"
+
+]
+
+all_stopwords = set(stopwords.words('english')).union(set(custom_stopwords))
+
+
+
+# UK/EU -> US spelling normalization map (lowercase)
+
+spelling_map = {
+
+    # -our -> -or
+
+    "labour": "labor",
+
+    "behaviour": "behavior",
+
+    "favour": "favor",
+"honour": "honor",
+
+"endeavour": "endeavor",
+
+"neighbour": "neighbor",
+
+
+
+# -re -> -er
+
+"centre": "center",
+
+"metre": "meter",
+
+"litre": "liter",
+
+"fibre": "fiber",
+
+
+
+# -ise -> -ize (common in policy/research language)
+
+"stabilise": "stabilize",
+
+"normalise": "normalize",
+
+"monetise": "monetize",
+
+"capitalise": "capitalize",
+
+"emphasise": "emphasize",
+
+"maximise": "maximize",
+
+"minimise": "minimize",
+
+"organise": "organize",
+
+"recognise": "recognize",
+
+
+
+# double-l variants
+
+"modelling": "modeling",
+
+"signalling": "signaling",
+
+"travelling": "traveling",
+
+"cancelled": "canceled",
+
+
+
+# other common differences in econ/policy text
+
+"programme": "program",
+
+"cheque": "check",
+
+"ageing": "aging",
+    "sceptical": "skeptical"
+
+}
+
+
+
+# List of n-grams to be treated as single tokens
+
+n_grams = [
+
+    "Monetary policy", "Federal Reserve", "Interest rate", "Financial stability",
+
+    "Quantitative easing", "Economic growth", "Inflation rate",
+
+    "Open market operations", "Monetary base", "Reserve requirements",
+
+    "Bank supervision", "Systemic risk", "Capital adequacy",
+
+    "Liquidity provision", "Discount window", "Financial crisis",
+
+    "Macroprudential policy", "Price stability", "Money supply",
+
+    "Asset purchases", "Nominal anchor", "Phillips curve",
+
+    "Inflation targeting", "Monetary transmission",
+
+    "Neutral interest rate", "Forward guidance", "Taylor rule",
+
+    "Exchange rate peg", "Nominal GDP targeting",
+
+    "Natural rate hypothesis", "Dual mandate",
+
+    "Lender of last resort", "Seigniorage revenue",
+
+    "Fiscal dominance", "Balance sheet channel", "Balance sheet",
+
+    "Time inconsistency", "Interest rate smoothing",
+
+    "Expectations hypothesis", "Risk-weighted assets",
+
+    "Endogenous Money", "Policy normalization", "Dot plot",
+
+    "Rate hike", "Forward projections", "FOMC statement",
+
+    "Economic outlook", "Policy rate", "Rate decision",
+
+    "Meeting minutes", "Press conference", "Rate expectations",
+
+    "Monetary accommodation", "Balance sheet runoff",
+
+    "Market reaction", "Policy stance", "Interest rate path",
+
+    "Policy framework", "Target range", "Growth projections",
+
+    "Federal funds rate", "Unemployment rate", "Labor market",
+
+    "Job creation", "Full employment", "Wage growth",
+
+    "Labor force participation", "Structural unemployment",
+
+    "Natural rate of unemployment", "Employment conditions",
+    "Jobless claims", "Fiscal stimulus", "Budget deficit",
+
+    "Government spending", "Tax policy", "Debt ceiling",
+
+    "Public debt", "Deficit spending", "Fiscal responsibility",
+
+    "Tax cuts", "Automatic stabilizers",
+
+    "Policy expectations", "Rate path", "Future guidance",
+
+    "Conditional guidance", "Commitment to transparency",
+
+    "Expectations management", "Interest rate expectations",
+
+    "Time-dependent guidance", "Outcome-based guidance",
+
+    "capital reform", "bank regulation",
+
+    "financial inclusion", "stress test"
+
+]
+
+
+
+def preprocess_text(text):
+
+    lemmatizer = WordNetLemmatizer()
+
+    text = str(text).lower()
+
+
+
+    # Normalize UK/EU spellings to US spellings (do this early)
+
+    for uk, us in spelling_map.items():
+
+      text = re.sub(rf"\b{re.escape(uk)}\b", us, text)
+
+
+
+    # Replace spaces in predefined n-grams with underscores
+
+    for phrase in n_grams:
+
+      text = re.sub(
+
+          r"\b" + re.escape(phrase.lower()) + r"\b",
+
+          phrase.lower().replace(" ", "_"),
+
+          text
+
+      )
+
+
+
+    tokens = word_tokenize(text)
+
+    tokens = [t for t in tokens if len(t) > 2 and t not in all_stopwords]
+    # Lemmatize
+
+    lemmatized_tokens = [lemmatizer.lemmatize(t) for t in tokens]
+
+    return lemmatized_tokens
+
+
+
+# Apply preprocessing
+
+data['processed_text'] = data['text'].apply(preprocess_text)
+
+data['processed_string'] = data['processed_text'].apply(' '.join)
+
+
+
+# Vectorize
+
+vectorizer = CountVectorizer(
+
+    max_df=0.95,
+
+    min_df=2,
+
+    max_features=1000
+
+)
+
+dtm = vectorizer.fit_transform(data['processed_string'])
+
+
+
+# Train LDA
+
+lda_model = LatentDirichletAllocation(
+
+    n_components=20,
+
+    random_state=42
+
+)
+
+lda_model.fit(dtm)
+
+
+
+# ===== PRINT TOP 20 WORDS PER TOPIC (MOST IMPORTANT FIRST) =====
+
+feature_names = vectorizer.get_feature_names_out()
+
+
+
+for topic_idx, topic in enumerate(lda_model.components_):
+
+    top_indices = topic.argsort()[-20:][::-1] # top 20, descending
+
+    top_terms = [feature_names[i] for i in top_indices]
+
+    print(f"Topic {topic_idx + 1}: {', '.join(top_terms)}\n")
+# ===== DOCUMENT–TOPIC WEIGHTS =====
+
+topic_weights = lda_model.transform(dtm)
+
+
+
+for doc_index, weights in enumerate(topic_weights):
+
+    print(
+
+        f"Document {doc_index + 1} - Topic Weights: "
+
+        f"{', '.join(map(str, weights))}"
+
+    )
+
+
+
+# Save topic weights to Excel
+
+topic_weights_df = pd.DataFrame(
+
+    topic_weights,
+
+    columns=[f"Topic_{i+1}" for i in range(20)]
+
+)
+
+
+
+topic_weights_df.to_excel(
+
+    r"e:\topic_weights_matrix.xlsx",
+
+    index=False
+
+)
+
+
+
+print(r"Topic weights matrix saved to 'e:\topic_weights_matrix.xlsx'")

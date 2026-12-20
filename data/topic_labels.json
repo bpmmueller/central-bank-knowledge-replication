@@ -1,0 +1,102 @@
+[
+  {
+    "topic": 1,
+    "label": "Financial markets",
+    "terms": "market, risk, financial, credit, investor, participant, asset, derivative, fund, management, information, price, system, value, liquidity, could, firm, institution, trading, recent"
+  },
+  {
+    "topic": 2,
+    "label": "Household credit",
+    "terms": "mortgage, household, income, loan, housing, credit, rate, home, consumer, percent, debt, borrower, financial, house, market, price, lending, lender, wealth, increase"
+  },
+  {
+    "topic": 3,
+    "label": "Risk management",
+    "terms": "risk, financial, management, institution, system, control, bank, information, organization, internal, data, process, business, board, financial stability, banking, practice, activity, macroprudential, framework"
+  },
+  {
+    "topic": 4,
+    "label": "Bank regulation",
+    "terms": "bank, capital, risk, banking, firm, regulatory, requirement, basel, regulation, supervisory, system, approach, supervisor, rule, stress, supervision, large, change, regulator, institution"
+  },
+  {
+    "topic": 5,
+    "label": "Payment systems",
+    "terms": "payment, service, bank, banking, system, card, retail, industry, consumer, customer, market, competition, product, innovation, business, consolidation, cost, national, scheme, technology"
+  },
+  {
+    "topic": 6,
+    "label": "International finance",
+    "terms": "market, financial, country, area, international, integration, currency, exchange, global, foreign, development, capital, economy, economic, domestic, system, border, rate, role, cross"
+  },
+  {
+    "topic": 7,
+    "label": "Business cycles",
+    "terms": "price, inflation, growth, rate, output, wage, effect, demand, change, real, chart, oil, economy, cost, unemployment, supply, average, higher, shock, increase"
+  },
+  {
+    "topic": 8,
+    "label": "Monetary policy",
+    "terms": "inflation, policy, monetary policy, central, bank, rate, term, economy, expectation, interest, economic, target, model, time, price, objective, long, forecast, change, uncertainty"
+  },
+  {
+    "topic": 9,
+    "label": "Digital money",
+    "terms": "payment, bank, money, system, digital, central, settlement, infrastructure, could, cash, service, technology, public, security, financial, currency, transaction, innovation, market, clearing"
+  },
+  {
+    "topic": 10,
+    "label": "Policy transmission",
+    "terms": "monetary policy, rate, inflation, area, policy, term, bank, measure, effect, interest, central, condition, purchase, transmission, risk, low, impact, market, paper, bond"
+  },
+  {
+    "topic": 11,
+    "label": "Financial stability",
+    "terms": "financial, bank, banking, crisis, financial stability, system, authority, supervision, supervisory, resolution, market, framework, central, prudential, national, sector, level, risk, global, single"
+  },
+  {
+    "topic": 12,
+    "label": "Economic activity",
+    "terms": "people, work, economic, time, business, make, today, data, public, example, financial, firm, research, good, way, much, world, market, well, economy"
+  },
+  {
+    "topic": 13,
+    "label": "Fiscal policy",
+    "terms": "fiscal, country, policy, area, economic, crisis, reform, government, union, debt, growth, economy, state, structural, public, national, monetary, level, deficit, adjustment"
+  },
+  {
+    "topic": 14,
+    "label": "Climate finance",
+    "terms": "area, climate, risk, growth, sector, economic, financial, term, economy, market, bank, development, level, global, measure, support, related, monetary policy, medium, investment"
+  },
+  {
+    "topic": 15,
+    "label": "Economic growth",
+    "terms": "economy, growth, productivity, capital, investment, rate, state, trade, united, economic, current, world, labor, global, increase, country, recent, saving, demand, account"
+  },
+  {
+    "topic": 16,
+    "label": "Community banking",
+    "terms": "community, bank, business, federal reserve, small, development, institution, credit, financial, loan, lending, local, program, banking, area, banker, important, economic, help, opportunity"
+  },
+  {
+    "topic": 17,
+    "label": "Euro area policy",
+    "terms": "area, monetary policy, central, monetary, price stability, economic, bank, member, policy, eurosystem, council, rate, term, country, decision, development, national, single, currency, union"
+  },
+  {
+    "topic": 18,
+    "label": "Inflation dynamics",
+    "terms": "inflation, percent, economy, price, month, economic, monetary policy, rate, labor market, employment, level, time, demand, pandemic, data, growth, expectation, job, supply, recent"
+  },
+  {
+    "topic": 19,
+    "label": "Liquidity risk",
+    "terms": "bank, market, financial, liquidity, asset, credit, system, crisis, funding, term, central, banking, money, security, fund, lending, risk, institution, collateral, capital"
+  },
+  {
+    "topic": 20,
+    "label": "Interest rates",
+    "terms": "rate, bank, economy, interest, chart, asset, risk, crisis, growth, around, since, term, financial, debt, market, level, yield, global, low, sector"
+  }
+]

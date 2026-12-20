@@ -1,0 +1,3 @@
+Optional author audit
+
+Read these six texts before seeing AI scores or the hidden index key. Use the same rubric and record your first judgments. A short explanation and a located quotation for each dimension are sufficient; a spreadsheet or separate notes are both acceptable. No need to fill model-specific columns. This is an author audit, not independent outside-human validation. AI coding can proceed while you do this, provided you do not inspect its answers first. Keep any later reconsideration separate from the original ratings.

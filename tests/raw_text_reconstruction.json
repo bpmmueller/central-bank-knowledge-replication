@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "date": "2026-12-20",
+  "raw_corpus_rows": 4977,
+  "dtm_shape": [
+    4977,
+    1000
+  ],
+  "dtm_nonzeros": 1828374,
+  "dtm_equal": true,
+  "reconstructed_model_weights_max_difference": 0.0,
+  "comparison": "Against the documented December 2026 reconstruction, not the historical December 2025 model.",
+  "raw_stage_elapsed_seconds": 387.39
+}

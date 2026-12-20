@@ -1,0 +1,41 @@
+Batch_03 assessment note
+Assessment date: 2026-12-04
+Rater: ChatGPT
+Model identifier: not recorded. No precise model/version identifier was reliably exposed; no model version was inferred.
+Assessment run ID: ChatGPT_Batch_03_2026-12-04_run01
+
+Scope: Only the three assigned files in For_Claude/Batch_03 were consulted. No browsing, external sources, other batches, index, other ratings, or delegation were used.
+One assessment run. First considered scores were recorded once per fully read speech and were not revised.
+Both rubric dimensions were assessed separately using the supplied frozen rubric and clarification.
+
+Coverage: All 9 speeches and all 131 supplied P blocks were read fully, including every final P block.
+An initial overlarge display was truncated; its affected passages were recovered in bounded speech reads before completion. A console encoding error was resolved by UTF-8 output. Neither issue left unread text.
+S019: 3 P blocks; final paragraph P003.
+S020: 20 P blocks; final paragraph P020.
+S021: 17 P blocks; final paragraph P017.
+S022: 13 P blocks; final paragraph P013.
+S023: 13 P blocks; final paragraph P013.
+S024: 23 P blocks; final paragraph P023.
+S025: 16 P blocks; final paragraph P016.
+S026: 8 P blocks; final paragraph P008.
+S027: 18 P blocks; final paragraph P018.
+
+Quotation verification: Python matched each exact quote to its stated speech and P paragraph using whitespace normalization only. No punctuation, spelling, case, or encoding substitutions were allowed.
+Quotes verified: 44/44; evidence quotes: 33; counterevidence quotes: 11; unverified: 0.
+CSV checks: nine unique expected IDs in supplied order; exact original columns; scores valid integers 0-3; evidence and counterevidence valid JSON arrays; 1-2 evidence quotations for each nonzero dimension; notes at most 120 words; final paragraph locators and required metadata checked; CSV round-trip preserved all scores and quotations.
+Input SHA-256 checks before and after output creation matched; original files were not modified.
+
+Source concerns recorded in CSV:
+S020: Referenced Table 1 is not supplied; the speech's narrative and conclusion are present.
+S021: Recurring character-encoding artifacts affect apostrophes, quotation marks and occasional words; substantive meaning remains readable.
+S022: An opening footnote marker 1 appears without accompanying note text; the supplied speech body reaches its closing thanks.
+S023: An encoding artifact appears in vis-a-vis; the complete supplied narrative remains intelligible.
+S024: Charts 1-7 are represented by captions and notes without plotted figures; numbered footnote references lack the corresponding footnote bodies.
+S025: Numbered references 1-8 appear in the narrative without the associated note bodies; supplied prose ends with the productivity discussion.
+S026: Recurring character-encoding artifacts affect apostrophes and quotation marks; closing website-navigation material is incidental. The speech remains readable.
+S027: Numbered references 1-27 appear without their associated note bodies; supplied narrative includes the final conclusion.
+
+Input SHA-256:
+Batch_03_Speeches.txt: 5ce4df4f854d26a8794d116d46a45f1db313a77171bfe13d542ff802aeb1be3c
+ratings_blank.csv: fb0c21a94737c73b64f5cbbc59e293631c31b256df4a1b8880b3045f4a654f42
+Claude_Prompt.txt: f688d106136af5e180d4b2364548fd65d24a3c39d88a256ee58a746aa8994b4e

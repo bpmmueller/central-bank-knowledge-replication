@@ -1,0 +1,45 @@
+Batch_04 independent assessment
+Assessment date: 2026-12-04 (UTC)
+Rater: ChatGPT
+Model identifier: not recorded
+Model provenance: No specific model/version identifier was supplied by the coordinator or reliably exposed in this reader interface. The application/rater identity is not used to guess a model identifier.
+Assessment run ID: batch04_20261204_chatgpt_01
+
+Scope and independence
+Used only the assigned Batch_04_Speeches.txt, Claude_Prompt.txt and ratings_blank.csv as substantive inputs. No browsing, other project files, index information, other readers, delegated assessments, repeated scoring runs or consensus voting were used.
+One considered assessment was recorded per speech. A and B were assessed separately under the supplied rubric and clarification. First scores were preserved through output creation and verification; no scores were changed for distributional balance or after checking quotations.
+
+Full reading coverage
+All 9 speeches and all 131 supplied P blocks were read in full, including final blocks, references, table text and figure notes wherever supplied.
+S028: P001 through P009 (9 blocks), complete.
+S029: P001 through P014 (14 blocks), complete.
+S030: P001 through P012 (12 blocks), complete.
+S031: P001 through P016 (16 blocks), complete.
+S032: P001 through P014 (14 blocks), complete.
+S033: P001 through P019 (19 blocks), complete.
+S034: P001 through P016 (16 blocks), complete.
+S035: P001 through P015 (15 blocks), complete.
+S036: P001 through P016 (16 blocks), complete.
+An initial overbroad display was truncated. All affected material was subsequently read in bounded speech-specific portions. Source rereading for completeness and encoding did not initiate a second assessment or alter any score.
+
+Output and checks
+ratings_completed_batch_04.csv contains exactly the 17 original column names and one row for each supplied ID, in original order.
+Both score fields contain integers 0-3. Each positive dimension has 1-2 evidence quotations. Evidence and counterevidence fields parse as JSON arrays with the required keys. Notes are each at most 120 words.
+Every quotation was checked by Python against its exact supplied speech and P block using contiguous substring matching after whitespace normalization only. No punctuation, spelling, capitalization or Unicode normalization was applied.
+34 evidence quotations and 16 counterevidence quotations checked: 50 verified; 0 failed. No quotation or CSV-format repair was required.
+All read_complete and last_paragraph_read entries match full recorded coverage. Date, rater, model provenance and stable run ID were checked. Verification also confirmed that the CSV retains the first recorded scores.
+The three input files were not modified. SHA-256 values immediately before output writing and after output verification matched:
+Batch_04_Speeches.txt: a47a0f54308b747194f0bea6441aadb6f724d864668a80ce4bb31c6d64086b4a
+Claude_Prompt.txt: 291aa820c2117960b0d93305bbbe1d352198c12c6e38a70ff4f8d77d02a223cd
+ratings_blank.csv: bd9bc13446851f53e875100a2750404c306251254150fa58bed462fa0ef416e6
+
+Source limitations
+S028: The header advertises a Q&A transcript, but only the introductory statement is supplied.
+S029 and S030: No apparent substantive source concern; speaking-note formatting in S030 was retained as source text.
+S031: Figure graphics are absent; notes for Figures 1-5 and flattened Table 1 are supplied, but referenced Figures 6-7 are absent.
+S032: Mojibake affects text; charts are not supplied graphically, referenced Chart 5 is absent, and introductory numbered footnote references lack their text.
+S033: Mojibake affects punctuation and accented words; the substantive text and final references remain readable.
+S034: Mojibake affects text and currency symbols; the four referenced presentation slides are not supplied.
+S035 and S036: Numbered endnotes are referenced but their corresponding text is absent.
+These concerns are recorded per row. Where referenced material is missing, notes identify the scores as provisional for the supplied text. No missing figures, words, notes or statements were invented.
+No accessibility or context-capacity blocker remained.

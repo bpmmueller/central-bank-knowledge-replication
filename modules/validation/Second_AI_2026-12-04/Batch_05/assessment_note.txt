@@ -1,0 +1,37 @@
+Batch_05 independent assessment
+Assessment date: 2026-12-04.
+Rater: ChatGPT.
+Model provenance: not recorded. No exact model/version identifier was reliably exposed in the assessment context; none was inferred.
+Assessment run ID: ChatGPT_Batch_05_2026-12-04_run01.
+
+Scope and procedure:
+Only the three supplied Batch_05 input files were consulted. No browsing, other project files, other readers, index values, or distribution targets were used.
+One assessment was made per speech. First considered scores were recorded after reading the supplied speech in full and were not rerated or changed during validation.
+The two dimensions were assessed separately under the supplied frozen rubric and prompt, with the authorized rater_id and output-name changes.
+All nine speeches and all 151 supplied P blocks were read, including references and each final P block. Reads were bounded to avoid truncated output.
+S037: 15 P blocks read; final P015.
+S038: 20 P blocks read; final P020.
+S039: 17 P blocks read; final P017.
+S040: 18 P blocks read; final P018.
+S041: 14 P blocks read; final P014.
+S042: 12 P blocks read; final P012.
+S043: 21 P blocks read; final P021.
+S044: 17 P blocks read; final P017.
+S045: 17 P blocks read; final P017.
+
+Validation:
+CSV has exactly 9 rows and 17 columns, matching template IDs, order and column names.
+All 44 quotations verified against the indicated speech and P block by exact substring matching after whitespace normalization only: 35 evidence quotations and 9 counterevidence quotations. No unverified quotations.
+Both JSON-array columns parsed successfully; required object keys, dimension labels and paragraph locators passed.
+All scores are valid integers in 0-3; metadata, final-paragraph locators and notes limits passed.
+Two quotation transcription repairs restored the exact supplied typographic characters (U+2019 and U+2122); all first scores were preserved.
+No input file was modified.
+
+Source limitations:
+The CSV records character corruption and referenced charts, slides or footnotes not reproduced in the supplied text where observed. These flags do not indicate unread P blocks. No additional missing prose was assumed.
+
+Input SHA-256 fingerprints:
+Batch_05_Speeches.txt: 168a366505cc4d285b8e2d11f54cf3062775c2e83475c18c32957040583d367a
+ratings_blank.csv: 5e2ae57964a06d6d927d24288c044270835f926101684a8eb70a8cef86a60727
+Claude_Prompt.txt: 9e789c15dc1ec2f509f6ec554d732f08da257d702e52bc743b3701d45406429c
+Output CSV SHA-256: 4725d70a01dd829c2bb39a0c8cb61558b576335893aba662b25a17c1dea8748a

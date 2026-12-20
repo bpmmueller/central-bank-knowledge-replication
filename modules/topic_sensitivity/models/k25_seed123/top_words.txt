@@ -1,0 +1,49 @@
+Topic 1: global, economy, country, trade, world, domestic, market, international, capital, united, foreign, emerging, current, state, account, financial, flow, rate, growth, policy
+
+Topic 2: market, risk, financial, asset, fund, credit, investor, price, capital, liquidity, firm, value, could, recent, stress, equity, institution, management, participant, system
+
+Topic 3: rate, bank, monetary_policy, term, interest, market, central, policy, asset, yield, purchase, bond, effect, low, short, interest_rate, inflation, long, lower, money
+
+Topic 4: price, inflation, energy, oil, rate, shock, demand, effect, real, cost, supply, expectation, increase, higher, term, good, wage, rise, change, level
+
+Topic 5: debt, government, saving, fiscal, deficit, security, state, tax, budget, rate, spending, benefit, private, percent, treasury, long, investment, federal, fund, could
+
+Topic 6: bank, banking, capital, firm, system, financial, regulation, regulatory, requirement, resolution, liquidity, large, insurance, reform, risk, supervision, stress, important, failure, crisis
+
+Topic 7: currency, exchange, international, market, rate, country, area, dollar, role, financial, monetary, foreign, economic, policy, central, world, system, reserve, state, euro
+
+Topic 8: financial, bank, crisis, market, credit, liquidity, economy, sector, risk, system, lending, loan, banking, funding, debt, finance, asset, capital, condition, institution
+
+Topic 9: market, financial, integration, area, cross, border, banking, sector, development, statistic, single, country, capital, bond, national, system, integrated, bank, security, level
+
+Topic 10: bank, chart, asset, household, income, debt, risk, equity, source, investment, rate, england, wealth, return, real, net, average, around, value, time
+
+Topic 11: climate, risk, change, fiscal, policy, bank, transition, related, 2020, government, impact, central, economy, area, action, financial, global, monetary_policy, sector, bond
+
+Topic 12: growth, productivity, labor, rate, economy, worker, job, unemployment, employment, firm, investment, output, change, increase, wage, capital, business, level, recent, trend
+
+Topic 13: rate, economy, growth, inflation, forecast, bank, target, demand, chart, time, uncertainty, output, interest, business, around, since, monetary_policy, much, period, gdp
+
+Topic 14: area, country, growth, economic, reform, fiscal, policy, structural, market, union, economy, term, level, state, adjustment, challenge, monetary, sector, convergence, member
+
+Topic 15: mortgage, loan, credit, housing, market, rate, home, federal_reserve, consumer, borrower, household, lending, percent, lender, income, financial, house, price, interest, low
+
+Topic 16: financial, economic, work, community, data, development, research, people, information, education, federal_reserve, public, opportunity, help, important, today, business, economy, system, program
+
+Topic 17: payment, bank, digital, money, service, banknote, cash, central, card, public, retail, area, eurosystem, national, system, scheme, could, currency, value, competition
+
+Topic 18: financial, financial_stability, bank, risk, system, crisis, framework, banking, central, supervision, policy, supervisory, prudential, sector, authority, institution, macro, level, important, measure
+
+Topic 19: inflation, percent, pandemic, economy, economic, level, monetary_policy, recovery, month, condition, outlook, time, rate, labor_market, growth, data, quarter, risk, employment, remain
+
+Topic 20: risk, bank, management, capital, basel, financial, supervisor, institution, banking, process, organization, supervisory, practice, internal, control, information, approach, standard, regulatory, disclosure
+
+Topic 21: bank, community, business, banking, small, service, federal_reserve, credit, institution, loan, financial, customer, lending, activity, banker, consumer, change, local, product, important
+
+Topic 22: union, member, country, national, economic, single, state, political, policy, time, market, first, rule, way, decision, institution, today, level, common, crisis
+
+Topic 23: market, system, financial, bank, payment, central, infrastructure, settlement, clearing, risk, service, security, innovation, participant, liquidity, technology, collateral, transaction, could, time
+
+Topic 24: inflation, policy, monetary_policy, central, bank, model, economy, expectation, economic, time, objective, decision, rate, target, federal_reserve, change, uncertainty, committee, term, forecast
+
+Topic 25: monetary_policy, area, price_stability, monetary, term, council, economic, rate, central, governing, development, eurosystem, medium, bank, policy, strategy, price, decision, objective, growth

@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "date": "2026-12-20",
+  "models": [
+    {
+      "model": "k15_seed123",
+      "max_absolute_topic_weight_difference": 0.0,
+      "fit_seconds": 56.46928079996724
+    },
+    {
+      "model": "k15_seed42",
+      "max_absolute_topic_weight_difference": 0.0,
+      "fit_seconds": 52.687668299884535
+    },
+    {
+      "model": "k20_seed123",
+      "max_absolute_topic_weight_difference": 0.0,
+      "fit_seconds": 83.4248959000688
+    },
+    {
+      "model": "k20_seed42",
+      "max_absolute_topic_weight_difference": 0.0,
+      "source": "Separate raw-workbook reconstruction test"
+    },
+    {
+      "model": "k25_seed123",
+      "max_absolute_topic_weight_difference": 0.0,
+      "fit_seconds": 224.04913379997015
+    },
+    {
+      "model": "k25_seed42",
+      "max_absolute_topic_weight_difference": 0.0,
+      "fit_seconds": 83.53140890004579
+    }
+  ],
+  "reference": "Documented reconstruction checkpoints, not historical 2025 weights."
+}

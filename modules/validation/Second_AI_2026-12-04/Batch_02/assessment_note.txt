@@ -1,0 +1,31 @@
+Assessment run: ChatGPT_Batch02_20261204_01
+Assessment date: 2026-12-04
+Rater: ChatGPT
+Model identifier: not recorded. A precise deployment/model identifier was not reliably exposed to this reader; none was inferred.
+
+Scope: Only Batch_02_Speeches.txt, ratings_blank.csv, and Claude_Prompt.txt in the assigned For_Claude/Batch_02 directory were consulted. No browsing, other batches, index information, other readers, delegation, repeated assessment runs, or consensus voting. The embedded rubric and coordinator override of rater_id were followed.
+
+Full reading coverage:
+S010: P001-P010 (10 P blocks)
+S011: P001-P016 (16 P blocks)
+S012: P001-P010 (10 P blocks)
+S013: P001-P016 (16 P blocks)
+S014: P001-P017 (17 P blocks)
+S015: P001-P018 (18 P blocks)
+S016: P001-P010 (10 P blocks)
+S017: P001-P017 (17 P blocks)
+S018: P001-P012 (12 P blocks)
+Total: 9 speeches and 126 P blocks, including every final P block.
+One preliminary combined read was truncated. All affected text was subsequently read again in bounded per-speech ranges before completion; no full-coverage declaration relies on truncated output.
+
+Assessment integrity: First considered scores were recorded once and preserved. Three quotations were repaired solely for exact Unicode typography after automated matching; no scores were changed. Evidence and counterevidence were assessed separately for the two dimensions.
+
+Validation:
+45/45 quotations verified against their exact speech and P locator: 34 evidence quotations and 11 counterevidence quotations.
+Matching is case-sensitive substring matching after whitespace normalization only. No punctuation, Unicode, case or spelling normalization was used. Zero unverified quotations remain.
+CSV parses successfully; header/order matches ratings_blank.csv; all nine expected IDs occur once; scores are integers 0-3; JSON arrays have the required keys and dimensions; each positive dimension has 1-2 evidence quotations; notes are at most 120 words; all read_complete and last_paragraph_read fields agree with coverage.
+Input SHA-256 hashes before and after output generation match; original inputs were not modified.
+
+Source limitations: Minor OCR/replacement-character issues are documented per row. Footnote text is absent where identified. S015 includes a flattened chart, and S018 ends with an open quotation after why. Those rows explain provisional interpretation of potentially missing material. No supplied P block was omitted from reading.
+
+Output: ratings_completed_batch_02.csv

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this replication package and the accompanying paper."
+title: "The Limits of Central Bankers' Knowledge: Replication Materials"
+authors:
+  - family-names: Mueller
+    given-names: Bernardo
+version: 1.0.0
+date-released: '2026-12-20'
+type: dataset

@@ -1,0 +1,48 @@
+Batch_06 assessment note
+Assessment date: 2026-12-04
+Rater: ChatGPT
+Model identifier: not recorded. No reliable model/version identifier was exposed to this isolated reader; none was inferred.
+Assessment run: ChatGPT_Batch_06_2026-12-04_run1
+
+Scope and method:
+Read only the three assigned Batch_06 source files. Applied the embedded frozen rubric and the acknowledgment clarification, with the coordinator-specified ChatGPT rater_id.
+Read every speech in full, including each final P block, using bounded speech/paragraph reads. All 127 supplied P blocks were read.
+Made one considered assessment per speech. No browsing, other project files, index information, other-rater judgments, delegation, repeated ratings, or consensus was used.
+All first scores were preserved. Verification made two punctuation-only quotation repairs: the apostrophe in S047/P007 and the en dashes in S050/P014. No other score changes occurred.
+
+Coverage (ID: number of supplied P blocks; final locator):
+S046: 14; P014
+S047: 12; P012
+S048: 15; P015
+S049: 17; P017
+S050: 14; P014
+S051: 7; P007
+S052: 19; P019
+S053: 12; P012
+S054: 17; P017
+
+Validation:
+CSV reloaded successfully with the exact 17 template columns and exactly one row for each of S046-S054.
+All scores are integers in 0-3; all rater, date, run, read-complete and final-locator fields checked.
+Both JSON columns parse as arrays with the required keys; each positive dimension has 1-2 evidence quotations.
+Notes are at most 120 whitespace-delimited words per speech.
+Exact substring checks against each quoted source paragraph, normalizing whitespace only: 46/46 quotations verified (36 evidence, 10 counterevidence).
+Unverified quotations: 0.
+Source files were read only; no input file was edited.
+
+Source concerns:
+S046: Mojibake appears where quotation marks and apostrophes belong. Footnote callouts 1-3 have no supplied note text. Prose remains readable.
+S047: None identified.
+S048: Numbered note callouts 1-15 appear, but corresponding note texts are not supplied; no break in the supplied prose is apparent.
+S049: Figures 1-8 and referenced slides are not supplied; numbered footnote texts also are absent. The prose is assessable.
+S050: Referenced Charts 1-5 are not supplied; prose remains assessable. The embedded bullet glyphs are formatting noise.
+S051: Apostrophes, title punctuation and the euro currency symbol are garbled in the supplied text. Prose remains readable.
+S052: Numbered note callouts 1-4 appear, but corresponding note texts are not supplied; no break in the supplied prose is apparent.
+S053: Footnote callouts 9 and 10 lack supplied note text; other footnotes are interleaved with prose. All P blocks remain readable.
+S054: Apostrophes, quotation marks and other punctuation are garbled throughout. In P011 the deposit-rate figure has a quotation mark where its sign is unclear. Prose remains assessable.
+Missing referenced figures/charts make the S049 and S050 assessments provisional, as stated in their notes. Other concerns concern text encoding or unsupplied note texts; all supplied prose remains assessable.
+
+Input SHA-256 values for reproducibility:
+Batch_06_Speeches.txt: 4578f4051dd51aa29ceae72e6625d86ee29413be9bdd1cca234608241d3c83e8
+ratings_blank.csv: 2917293f0586e197cf81b95ed3dd1af53fdb147c0ed86a26b2bf5338935f9a27
+Claude_Prompt.txt: 89757f9c696551b631fda9fa25ba8bb4e90c5bbf5f178f64f866f260a5df7346

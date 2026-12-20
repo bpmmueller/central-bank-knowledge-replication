@@ -1,0 +1,9 @@
+{
+  "benchmark_n": 102,
+  "corpus_n": 4977,
+  "logarithm": "natural",
+  "direction": "benchmark || speech",
+  "maximum_absolute_difference": 4.649188205974042e-06,
+  "mean_absolute_difference": 4.5744263749198054e-07,
+  "main_scores": "Archived values remain the regression inputs; recomputation from rounded weights is an audit, not a substitution."
+}

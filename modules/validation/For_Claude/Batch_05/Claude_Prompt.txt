@@ -1,0 +1,26 @@
+Please independently assess the nine speeches in the attached Batch_05_Speeches.txt, using the rubric embedded in that file. The accompanying ratings_blank.csv supplies the required IDs and column names.
+
+Read all nine texts fully, including the last P block. Assess epistemic acknowledgment and asserted certainty separately. Apply exactly this clarification:
+"Do not reduce acknowledgment solely because the speech also makes confident claims. Assess the extent and development of the acknowledged limitations separately."
+
+Use only the supplied files. Do not browse, consult earlier conversations or other readers' judgments, infer an index value, or try to achieve a particular score distribution. This is one assessment per speech, with no repeated runs or consensus voting. Do not revise a score merely to make the batch look balanced.
+
+Return a downloadable CSV named ratings_completed_batch_05.csv with exactly one row per supplied blind_id, keeping all column names.
+- epistemic_acknowledgment_0_3 and asserted_certainty_0_3: integers 0, 1, 2 or 3; leave a score blank only if it cannot be assessed.
+- subject and genre: short descriptions.
+- forecast_policy_claims: yes/no and a few words.
+- evidence_paragraphs: a valid JSON array of objects with keys dimension (A or B), paragraph (e.g. P003), and quote (short exact quotation).
+- counterevidence: same JSON format, or [] if none.
+- notes: at most about 120 words per speech, explaining both ratings, any zero score, and material borderline choices.
+- source_quality: ok, concern or unassessable.
+- source_concerns: describe any apparent missing material or corruption; leave blank if none.
+- read_complete: yes only if every supplied P block was read; otherwise no and explain.
+- last_paragraph_read: the final P locator actually read.
+- rater_id: Claude.
+- model_id: use only the identifier supplied by the coordinator or reliably visible in your interface. Otherwise write not recorded; do not invent a model/version.
+- assessment_date: actual date of assessment in YYYY-MM-DD.
+- assessment_run_id: one stable identifier for this batch.
+
+Verify every quotation against the supplied text, preferably by script, allowing only whitespace differences. Report any quotation you could not verify. If a file is inaccessible or content exceeds your readable context, stop and state exactly what you could not read; do not claim full coverage.
+
+After creating the CSV, give only a short completion note: IDs assessed, source concerns, quotation-check method, and any limitations. Do not add an extended narrative evaluation or infer what the research should conclude.

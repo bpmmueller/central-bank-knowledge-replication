@@ -1,0 +1,49 @@
+Topic 1: market, risk, financial, credit, investor, management, participant, derivative, fund, liquidity, security, asset, information, value, trading, recent, firm, instrument, could, institution
+
+Topic 2: mortgage, household, loan, credit, income, housing, rate, home, debt, borrower, market, lending, financial, house, percent, consumer, lender, wealth, price, increase
+
+Topic 3: financial, risk, system, financial_stability, sector, crisis, institution, macro, prudential, policy, bank, macroprudential, market, capital, vulnerability, important, stress, credit, framework, tool
+
+Topic 4: bank, risk, capital, regulatory, basel, requirement, banking, firm, supervisory, approach, supervisor, regulation, management, rule, standard, system, framework, stress, supervision, change
+
+Topic 5: payment, service, bank, card, market, retail, system, scheme, national, competition, banking, industry, eurosystem, customer, business, area, cost, instrument, direct, time
+
+Topic 6: market, financial, country, international, currency, integration, area, exchange, global, foreign, development, economy, domestic, world, system, role, economic, capital, rate, trade
+
+Topic 7: price, inflation, oil, energy, cost, effect, good, demand, increase, real, market, supply, rise, change, consumer, commodity, economy, shock, higher, recent
+
+Topic 8: inflation, policy, monetary_policy, central, bank, rate, expectation, term, economy, model, economic, interest, target, objective, time, long, change, uncertainty, forecast, decision
+
+Topic 9: payment, bank, system, money, digital, central, settlement, infrastructure, technology, service, could, innovation, financial, cash, public, private, clearing, transaction, currency, security
+
+Topic 10: monetary_policy, inflation, pandemic, policy, shock, area, effect, 2020, paper, covid, slide, economic, 2022, impact, working, rate, bank, firm, supply, 2019
+
+Topic 11: bank, financial, supervisory, supervision, banking, authority, national, framework, central, level, market, crisis, global, supervisor, institution, member, system, financial_stability, single, regulation
+
+Topic 12: people, work, time, economic, make, world, much, today, way, good, public, economy, first, well, example, even, job, benefit, change, social
+
+Topic 13: fiscal, policy, crisis, country, government, debt, economic, deficit, economy, area, imbalance, state, public, national, growth, budget, adjustment, current, gdp, rule
+
+Topic 14: area, climate, risk, term, condition, bank, financial, economic, monetary_policy, measure, related, economy, support, outlook, remain, sector, inflation, global, market, transition
+
+Topic 15: economy, growth, productivity, investment, capital, trade, rate, state, united, global, economic, current, world, recent, technology, business, saving, increase, country, account
+
+Topic 16: community, bank, business, federal_reserve, small, development, local, credit, program, institution, lending, loan, economic, important, area, opportunity, financial, help, banking, research
+
+Topic 17: area, monetary, monetary_policy, economic, price_stability, central, member, council, union, country, bank, currency, policy, national, eurosystem, state, decision, development, rate, single
+
+Topic 18: inflation, percent, economy, fomc, economic, employment, rate, monetary_policy, labor_market, time, month, level, job, longer, increase, price, policy, recovery, federal_funds_rate, recent
+
+Topic 19: bank, financial, market, system, banking, liquidity, asset, crisis, firm, capital, institution, funding, fund, federal_reserve, credit, term, large, lending, insurance, security
+
+Topic 20: rate, bank, asset, interest, term, yield, bond, market, chart, risk, low, debt, real, purchase, long, level, return, lower, interest_rate, economy
+
+Topic 21: financial, risk, bank, institution, information, management, banking, organization, business, consumer, service, product, industry, activity, control, federal_reserve, company, data, process, change
+
+Topic 22: bank, market, central, liquidity, monetary_policy, financial, credit, money, measure, term, rate, operation, collateral, risk, crisis, asset, policy, condition, time, price_stability
+
+Topic 23: area, country, reform, growth, economic, structural, market, policy, term, rate, labor, economy, monetary_policy, employment, price_stability, level, union, fiscal, long, increase
+
+Topic 24: bank, banking, area, union, sector, resolution, capital, financial, single, market, non, risk, banks, border, cost, recovery, crisis, cross, sharing, financing
+
+Topic 25: inflation, growth, rate, economy, demand, chart, since, wage, level, output, target, unemployment, forecast, data, average, around, time, monetary_policy, term, price

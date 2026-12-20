@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "numeric_tolerance": {
+    "relative": 1e-09,
+    "absolute": 1e-09
+  },
+  "csv_checks": [
+    {
+      "file": "reference\\manuscript\\Estimation_Sample_Summary.csv",
+      "rows": 4,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\manuscript\\Figure2_Rolling_Means.csv",
+      "rows": 1542,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\manuscript\\Figure3_Year_Effects.csv",
+      "rows": 29,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\selection\\corpus_counts.csv",
+      "rows": 6,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\selection\\regression_results.csv",
+      "rows": 115,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\selection\\retention_by_bank_threshold.csv",
+      "rows": 18,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\selection\\sample_composition.csv",
+      "rows": 12,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\supplementary\\supplementary_chair_results.csv",
+      "rows": 45,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\table2\\leave_one_speaker_out.csv",
+      "rows": 34,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\table2\\speaker_roster_and_weights.csv",
+      "rows": 17,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\table2\\table2_results.csv",
+      "rows": 10,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\topic_sensitivity\\benchmark_membership_weights.csv",
+      "rows": 102,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\topic_sensitivity\\kl_forward_scores.csv",
+      "rows": 4977,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\topic_sensitivity\\regression_summary.csv",
+      "rows": 90,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\topic_sensitivity\\score_comparisons.csv",
+      "rows": 75,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\validation\\rating_disagreements.csv",
+      "rows": 34,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\validation\\ratings_joined_with_index.csv",
+      "rows": 54,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\validation\\tercile_descriptions.csv",
+      "rows": 6,
+      "status": "PASS"
+    },
+    {
+      "file": "reference\\validation\\validation_summary.csv",
+      "rows": 4,
+      "status": "PASS"
+    }
+  ],
+  "table1_formatted_text_equal": true,
+  "validation_json_equal_ignoring_creation_and_file_digest": true
+}

@@ -1,0 +1,53 @@
+Independent assessment note
+Batch: Batch_01
+Assessment date: 2026-12-04
+Rater: ChatGPT
+Model identifier: not recorded
+Model provenance: No reliable exact model/version identifier was exposed in this reader's context/interface; none was inferred.
+Assessment run: ChatGPT_Batch_01_2026-12-04_run1
+
+Scope and method:
+Used only Batch_01_Speeches.txt, ratings_blank.csv and Claude_Prompt.txt from the assigned input directory.
+All nine speeches were read fully, including every final P block. An initially overbroad display was truncated; complete coverage was then obtained by bounded per-speech reads.
+Applied the embedded frozen rubric and clarification, assessing acknowledgment and certainty separately.
+One considered assessment per speech; first scores were fixed after full reading. No reratings, balancing, or consensus.
+No external browsing, other project files, index information, other readers' judgments, or delegation.
+Original input files were read only and left unchanged.
+
+Full coverage:
+S001: 14 P blocks, through P014
+S002: 16 P blocks, through P016
+S003: 18 P blocks, through P018
+S004: 13 P blocks, through P013
+S005: 16 P blocks, through P016
+S006: 20 P blocks, through P020
+S007: 15 P blocks, through P015
+S008: 18 P blocks, through P018
+S009: 9 P blocks, through P009
+
+Total P blocks fully read: 139
+
+Checks:
+Exactly 9 unique supplied IDs, in supplied order, with all original CSV column names.
+Scores are integers in 0-3; metadata and final P locators verified.
+Both evidence fields parse as JSON arrays with exactly the required object keys.
+Each nonzero dimension has 1-2 supporting quotations; all notes have at most 120 words.
+Quotation verification: 48/48 passed against exact supplied paragraph text, allowing only whitespace normalization.
+Unverified quotations: 0.
+Three initial typography mismatches were repaired to the exact source characters (S002 em dashes, S004 en dash, S009 trademark-sign corruption).
+Underlying Unicode checks resolved display-only apparent currency/fraction problems in S006 and S007; corresponding source descriptions were corrected.
+No scores changed. Final scores were checked against the first recorded scores.
+The final CSV was reopened and parsed successfully.
+
+Source concerns:
+S004: Referenced charts 1-12 and tables are not supplied; their contents were not inferred. Prose is readable apart from incidental page-number artifacts.
+S005: Repeated encoding/text-conversion corruption affects apostrophes, quotation marks, Pillar 2 formatting, and a monetary amount in P013. Most substantive prose remains assessable.
+S006: Referenced charts 1-7 are absent, and footnotes/page numbers interrupt prose. The supplied P blocks remain readable.
+S009: Encoding/text-conversion errors affect apostrophes, quotation marks, and accented names in notes; substantive arguments remain readable.
+
+Source limitations were assessed only from supplied material. Missing figures and genuinely corrupted wording were not reconstructed.
+
+Input SHA-256 hashes at validation:
+Batch_01_Speeches.txt: ee42963add7baa747c05afe9feb4b0728fff130dd00bc9e59a8f84670422f5c0
+ratings_blank.csv: 03289af93cc6208d47da74efe0f510a3dc684fbe55f00daf0d8bc8af80fb773a
+Claude_Prompt.txt: d87955e0f8f5bf637d04dd72d5cb6fce320036f211a818653ea77929ef753cd5
