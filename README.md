@@ -9,6 +9,8 @@ Start with [REPLICATION_SCOPE.md](REPLICATION_SCOPE.md). Reported estimates are 
 
 ## Download and run
 
+**[Download the complete replication package (v1.0.0, 80.2 MB)](https://github.com/bpmmueller/central-bank-knowledge-replication/releases/download/v1.0.0/Central_Bank_Replication_Package_2026-12-20.zip)** · [Release notes and versioned record](https://github.com/bpmmueller/central-bank-knowledge-replication/releases/tag/v1.0.0)
+
 Download the complete ZIP attached to the repository's release and extract it into a short path, such as `C:\research\cb-replication`. The ZIP is self-contained, including large input files and fitted models. The GitHub source tree contains the documentation and code; the release ZIP additionally contains the data and model artifacts required to run it. Downloading only GitHub's automatic “Source code” ZIP is insufficient.
 
 Use Python 3.14 with the versions recorded in `requirements.txt`. An isolated environment is recommended:
